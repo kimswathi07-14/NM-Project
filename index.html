@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Swathi - Web Developer Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="sidebar">
+      <a href="#home" class="logo">
+        <img src="logo.png" alt="Logo" />
+      </a>
+      <h2>Swathi</h2>
+      <ul>
+        <li><a href="#home">🏠 Home</a></li>
+        <li><a href="#about">👤 About</a></li>
+        <li><a href="#skills">🛠 Skills</a></li>
+        <li><a href="#projects">📂 Projects</a></li>
+        <li><a href="#contact">✉ Contact</a></li>
+      </ul>
+      <div class="social-links">
+        <a href="https://github.com" target="_blank">
+          <img src="github-icon.svg" alt="GitHub" />
+        </a>
+        <a href="https://linkedin.com" target="_blank">
+          <img src="linkedin-icon.svg" alt="LinkedIn" />
+        </a>
+      </div>
+    </div>
+
+    <div class="main">
+      <section id="home" class="section home">
+        <h1 class="fade-in">Hi, I'm <span class="accent-color">Swathi</span></h1>
+        <p class="typing-text"></p>
+        <button class="glow-btn pulse">Explore My Work</button>
+      </section>
+
+      <section id="about" class="section about">
+        <h2 class="section-title">About Me</h2>
+        <div class="about-content">
+          <div class="profile-pic-container">
+            <img src="profile.jpg" alt="Swathi's profile picture" class="profile-pic" />
+          </div>
+          <div class="about-text">
+            <p>
+              I'm a passionate front-end developer based in Bangalore, with a knack for building
+              responsive and visually stunning web applications. I thrive on bringing creative ideas
+              to life and am always exploring the latest technologies to create intuitive user
+              experiences.
+            </p>
+            <p>
+              My journey began with a curiosity for how websites work, which quickly evolved into a
+              full-fledged passion. I specialize in the **MERN stack**, with a deep focus on
+              **React.js** for crafting dynamic and scalable user interfaces. I love the challenge
+              of problem-solving and believe that great code is both functional and elegant.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section id="skills" class="section skills">
+        <h2 class="section-title">My Skills</h2>
+        <p class="center-text">I leverage these technologies to build digital experiences:</p>
+        <div class="skill-list">
+          <div class="skill-card">
+            <h3>Front-End</h3>
+            <ul>
+              <li>HTML5, CSS3, Sass</li>
+              <li>JavaScript (ES6+)</li>
+              <li>React.js, Redux</li>
+              <li>Responsive Design</li>
+            </ul>
+          </div>
+          <div class="skill-card">
+            <h3>Back-End</h3>
+            <ul>
+              <li>Node.js, Express</li>
+              <li>REST APIs</li>
+              <li>MongoDB</li>
+              <li>GraphQL</li>
+            </ul>
+          </div>
+          <div class="skill-card">
+            <h3>Tools & Practices</h3>
+            <ul>
+              <li>Git & GitHub</li>
+              <li>Webpack, npm</li>
+              <li>Figma, Photoshop</li>
+              <li>Agile Methodologies</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects" class="section projects">
+        <h2 class="section-title">Recent Projects</h2>
+        <div class="project-grid">
+          <div class="project-card">
+            <h3>Website for Cake Shop</h3>
+            <p>A full-stack e-commerce platform built with MERN stack, featuring user authentication, product listings, and a Stripe payment gateway.</p>
+            <a href="#" class="project-link">View Project →</a>
+          </div>
+
+          <div class="project-card">
+            <h3>Portfolio Website</h3>
+            <p>A sleek and modern personal portfolio site with animations and a responsive layout. (The one you're currently on!)</p>
+            <a href="#" class="project-link">View Code →</a>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="section contact">
+        <h2 class="section-title">Get in Touch</h2>
+        <p class="center-text">I'm currently open to new opportunities. Let's build something great together!</p>
+        <form>
+          <input type="text" placeholder="Your Name" required />
+          <input type="email" placeholder="Your Email" required />
+          <textarea placeholder="Your Message" required></textarea>
+          <button type="submit" class="glow-btn">Send Message</button>
+        </form>
+      </section>
+
+      <footer>
+        <p>&copy; 2025 Swathi. All Rights Reserved.</p>
+        <div class="social-links">
+          <a href="https://github.com" target="_blank">GitHub</a>
+          <a href="https://linkedin.com" target="_blank">LinkedIn</a>
+        </div>
+      </footer>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
